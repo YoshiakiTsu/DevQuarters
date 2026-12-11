@@ -1,7 +1,7 @@
 # DevQuarters
 O DevQuarters é um painel local para coordenar Codex, Claude Code e Antigravity em um escritório animado em pixel art. Envie tarefas, atribua funções e acompanhe os agentes planejando, programando e revisando mudanças no seu projeto. Disponível para macOS e Windows.
 
-# DevQuarters
+# O que é?
 
 O **DevQuarters** é um painel local para coordenar Codex, Claude Code e Antigravity, as ferramentas de linha de comando da OpenAI, Anthropic e Google. A interface é um escritório animado em pixel art, onde você acompanha cada agente desde a reunião de planejamento até a implementação e a revisão.
 
